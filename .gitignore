@@ -1,0 +1,11 @@
+node_modules/
+cdk.out/
+outputs.json
+cdk.context.json
+.env
+.env.*
+.DS_Store
+*.log
+*.tsbuildinfo
+*.local
+*.local.*

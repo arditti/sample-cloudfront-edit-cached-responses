@@ -1,0 +1,10 @@
+{
+  "name": "editor-hono",
+  "private": true,
+  "type": "module",
+  "license": "MIT-0",
+  "dependencies": {
+    "@hono/node-server": "2.2.0",
+    "hono": "5.0.6"
+  }
+}

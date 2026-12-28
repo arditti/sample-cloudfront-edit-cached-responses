@@ -1,0 +1,10 @@
+{
+  "name": "editor-express",
+  "private": true,
+  "type": "module",
+  "license": "MIT-0",
+  "dependencies": {
+    "ejs": "7.0.2",
+    "express": "5.3.0"
+  }
+}
